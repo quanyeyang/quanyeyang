@@ -14,6 +14,7 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-02 · [Raft Cluster: Automatic voter management and serialized membership changes](https://github.com/valkey-io/valkey/pull/4456) in **valkey-io/valkey**
 - 2026-12-02 · [Fix AOF/slot-migration dropping deleted stream PEL entries](https://github.com/valkey-io/valkey/pull/4973) in **valkey-io/valkey**
 - 2026-12-01 · [Raft Cluster: skip the persisted log prefix on incremental append](https://github.com/valkey-io/valkey/pull/5645) in **valkey-io/valkey**
 - 2026-12-01 · [Raft Cluster: compute the ReadIndex quorum round once per batch](https://github.com/valkey-io/valkey/pull/5631) in **valkey-io/valkey**
@@ -43,7 +44,6 @@ I love Linux kernel, but just a newbie ;)
 - 2026-08-10 · [Fix re-entry into processPendingCommandAndInputBuffer on blocked clients](https://github.com/valkey-io/valkey/pull/4376) in **valkey-io/valkey**
 - 2026-08-10 · [Fix frozen monotonic clock on unsynchronised TSC hosts](https://github.com/valkey-io/valkey/pull/4346) in **valkey-io/valkey**
 - 2026-08-07 · [Fix/ready key blocked client uaf](https://github.com/valkey-io/valkey/pull/4212) in **valkey-io/valkey**
-- 2026-08-06 · [tests/rdma: add valkey-benchmark --rdma stress for RDMA + IO threads](https://github.com/valkey-io/valkey/pull/4025) in **valkey-io/valkey**
 <!-- END_RECENT_PRS -->
 
 [Browse all merged pull requests](https://github.com/search?q=author%3Aquanyeyang+is%3Apr+is%3Amerged+-user%3Aquanyeyang&type=pullrequests)
