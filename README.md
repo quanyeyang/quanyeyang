@@ -14,6 +14,9 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-02 · [Fix AOF/slot-migration dropping deleted stream PEL entries](https://github.com/valkey-io/valkey/pull/4973) in **valkey-io/valkey**
+- 2026-12-01 · [Raft Cluster: skip the persisted log prefix on incremental append](https://github.com/valkey-io/valkey/pull/5645) in **valkey-io/valkey**
+- 2026-12-01 · [Raft Cluster: compute the ReadIndex quorum round once per batch](https://github.com/valkey-io/valkey/pull/5631) in **valkey-io/valkey**
 - 2026-11-24 · [Raft: reduce data loss risk during atomic slot migration](https://github.com/valkey-io/valkey/pull/5429) in **valkey-io/valkey**
 - 2026-11-23 · [Raft Cluster: keep replicating after a successful AE\_ACK](https://github.com/valkey-io/valkey/pull/5520) in **valkey-io/valkey**
 - 2026-11-17 · [Raft Cluster: leave the cluster when applying NODE\_FORGET for ourselves](https://github.com/valkey-io/valkey/pull/5414) in **valkey-io/valkey**
@@ -41,9 +44,6 @@ I love Linux kernel, but just a newbie ;)
 - 2026-08-10 · [Fix frozen monotonic clock on unsynchronised TSC hosts](https://github.com/valkey-io/valkey/pull/4346) in **valkey-io/valkey**
 - 2026-08-07 · [Fix/ready key blocked client uaf](https://github.com/valkey-io/valkey/pull/4212) in **valkey-io/valkey**
 - 2026-08-06 · [tests/rdma: add valkey-benchmark --rdma stress for RDMA + IO threads](https://github.com/valkey-io/valkey/pull/4025) in **valkey-io/valkey**
-- 2026-08-05 · [Fix RDMA + IO threads re-entrancy and busy-loop via connection postpone masks](https://github.com/valkey-io/valkey/pull/3611) in **valkey-io/valkey**
-- 2026-08-03 · [Fix RESP3 push frame torn apart on self-publish with copy avoidance](https://github.com/valkey-io/valkey/pull/4253) in **valkey-io/valkey**
-- 2026-08-03 · [Prevent double-free of the module timer when the callback stops it](https://github.com/valkey-io/valkey/pull/4211) in **valkey-io/valkey**
 <!-- END_RECENT_PRS -->
 
 [Browse all merged pull requests](https://github.com/search?q=author%3Aquanyeyang+is%3Apr+is%3Amerged+-user%3Aquanyeyang&type=pullrequests)
