@@ -14,6 +14,9 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-04 · [Fix/upstream sync 209](https://github.com/multipath-tcp/packetdrill/pull/212) in **multipath-tcp/packetdrill**
+- 2026-12-04 · [Fix missing and incorrect options in valkey-cli help](https://github.com/valkey-io/valkey/pull/4857) in **valkey-io/valkey**
+- 2026-12-04 · [Raft Cluster: transfer leadership when the leader has cluster-voter no](https://github.com/valkey-io/valkey/pull/5737) in **valkey-io/valkey**
 - 2026-12-02 · [Raft Cluster: Automatic voter management and serialized membership changes](https://github.com/valkey-io/valkey/pull/4456) in **valkey-io/valkey**
 - 2026-12-02 · [Fix AOF/slot-migration dropping deleted stream PEL entries](https://github.com/valkey-io/valkey/pull/4973) in **valkey-io/valkey**
 - 2026-12-01 · [Raft Cluster: skip the persisted log prefix on incremental append](https://github.com/valkey-io/valkey/pull/5645) in **valkey-io/valkey**
