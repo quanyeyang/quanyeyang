@@ -14,6 +14,7 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-08 · [Raft Cluster: replace failed voters one at a time](https://github.com/valkey-io/valkey/pull/5762) in **valkey-io/valkey**
 - 2026-12-07 · [Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM](https://github.com/valkey-io/valkey/pull/4961) in **valkey-io/valkey**
 - 2026-12-04 · [Fix/upstream sync 209](https://github.com/multipath-tcp/packetdrill/pull/212) in **multipath-tcp/packetdrill**
 - 2026-12-04 · [Fix missing and incorrect options in valkey-cli help](https://github.com/valkey-io/valkey/pull/4857) in **valkey-io/valkey**
