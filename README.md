@@ -14,6 +14,7 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-11 · [Raft Cluster: balance voters across availability zones](https://github.com/valkey-io/valkey/pull/5869) in **valkey-io/valkey**
 - 2026-12-10 · [Raft Cluster: avoid port collisions in parallel protocol tests](https://github.com/valkey-io/valkey/pull/5870) in **valkey-io/valkey**
 - 2026-12-08 · [Raft Cluster: replace failed voters one at a time](https://github.com/valkey-io/valkey/pull/5762) in **valkey-io/valkey**
 - 2026-12-07 · [Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM](https://github.com/valkey-io/valkey/pull/4961) in **valkey-io/valkey**
@@ -63,7 +64,6 @@ I love Linux kernel, but just a newbie ;)
 - 2026-05-06 · [valkey-benchmark: centralize RDMA WRITABLE kick via createFileEvent](https://github.com/valkey-io/valkey/pull/3492) in **valkey-io/valkey**
 - 2026-02-26 · [Lazy loading of RDMA libs in CLI/Benchmark when building as module](https://github.com/valkey-io/valkey/pull/3072) in **valkey-io/valkey**
 - 2026-02-23 · [Implement runtime dynamic loading for RDMA libraries](https://github.com/valkey-io/libvalkey/pull/284) in **valkey-io/libvalkey**
-- 2025-12-21 · [enforce 64‑bit off\_t regardless of include order; prevent LTO type mismatch \(Fixes #2938\)](https://github.com/valkey-io/valkey/pull/2943) in **valkey-io/valkey**
 <!-- END_RECENT_PRS -->
 
 [Browse all merged pull requests](https://github.com/search?q=author%3Aquanyeyang+is%3Apr+is%3Amerged+-user%3Aquanyeyang&type=pullrequests)
