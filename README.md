@@ -14,6 +14,7 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-16 · [Raft Cluster: reduce leader election latency and align timeouts](https://github.com/valkey-io/valkey/pull/5996) in **valkey-io/valkey**
 - 2026-12-15 · [Raft: reject stale proposals against uncommitted shard epochs](https://github.com/valkey-io/valkey/pull/5593) in **valkey-io/valkey**
 - 2026-12-15 · [Project this App's review readiness onto a PR label](https://github.com/valkey-io/valkey-review-bot/pull/68) in **valkey-io/valkey-review-bot**
 - 2026-12-14 · [Raft Cluster: wait for HI before sending AppendEntries or snapshots](https://github.com/valkey-io/valkey/pull/5928) in **valkey-io/valkey**
@@ -63,7 +64,6 @@ I love Linux kernel, but just a newbie ;)
 - 2026-06-17 · [\[llvm-exegesis\] Add did-you-mean hint for unknown opcodes](https://github.com/llvm/llvm-project/pull/203463) in **llvm/llvm-project**
 - 2026-06-15 · [Raft Cluster: Implement Pre-Vote protocol to prevent term inflation](https://github.com/valkey-io/valkey/pull/3931) in **valkey-io/valkey**
 - 2026-05-27 · [add/CVE-2026-25243 Invalid Memory Access in Redis RESTORE Command May Lead to Remote Code Execution](https://github.com/Unclecheng-li/poc-lab/pull/6) in **Unclecheng-li/poc-lab**
-- 2026-05-22 · [add/CVE-2026-27623-valkey-dos](https://github.com/Unclecheng-li/poc-lab/pull/4) in **Unclecheng-li/poc-lab**
 <!-- END_RECENT_PRS -->
 
 [Browse all merged pull requests](https://github.com/search?q=author%3Aquanyeyang+is%3Apr+is%3Amerged+-user%3Aquanyeyang&type=pullrequests)
