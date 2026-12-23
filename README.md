@@ -14,6 +14,8 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-23 · [Raft Cluster: fix a voter rebalancing race and a flaky snapshot test](https://github.com/valkey-io/valkey/pull/6127) in **valkey-io/valkey**
+- 2026-12-23 · [Raft Cluster: reconnect the old leader in the DEL\_VOTER step-down test](https://github.com/valkey-io/valkey/pull/6150) in **valkey-io/valkey**
 - 2026-12-22 · [nrUE: honor the -q interval for L1 timing statistics](https://github.com/duranta-project/openairinterface5g/pull/1357) in **duranta-project/openairinterface5g**
 - 2026-12-22 · [Raft Cluster: stop accepting writes in minority partitions](https://github.com/valkey-io/valkey/pull/6050) in **valkey-io/valkey**
 - 2026-12-21 · [Raft: keep MIGRATING until the source applies SLOT\_CHANGE](https://github.com/valkey-io/valkey/pull/6088) in **valkey-io/valkey**
@@ -62,8 +64,6 @@ I love Linux kernel, but just a newbie ;)
 - 2026-08-06 · [tests/rdma: add valkey-benchmark --rdma stress for RDMA + IO threads](https://github.com/valkey-io/valkey/pull/4025) in **valkey-io/valkey**
 - 2026-08-05 · [Fix RDMA + IO threads re-entrancy and busy-loop via connection postpone masks](https://github.com/valkey-io/valkey/pull/3611) in **valkey-io/valkey**
 - 2026-08-03 · [Fix RESP3 push frame torn apart on self-publish with copy avoidance](https://github.com/valkey-io/valkey/pull/4253) in **valkey-io/valkey**
-- 2026-08-03 · [Prevent double-free of the module timer when the callback stops it](https://github.com/valkey-io/valkey/pull/4211) in **valkey-io/valkey**
-- 2026-07-21 · [Check and reject invalid slot import job names](https://github.com/valkey-io/valkey/pull/4210) in **valkey-io/valkey**
 <!-- END_RECENT_PRS -->
 
 [Browse all merged pull requests](https://github.com/search?q=author%3Aquanyeyang+is%3Apr+is%3Amerged+-user%3Aquanyeyang&type=pullrequests)
