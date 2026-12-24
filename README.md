@@ -14,6 +14,9 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-23 · [Fix reply ordering during synchronous cluster redirects](https://github.com/valkey-io/libvalkey/pull/392) in **valkey-io/libvalkey**
+- 2026-12-23 · [Raft: keep IMPORTING until the target applies SLOT\_CHANGE](https://github.com/valkey-io/valkey/pull/6161) in **valkey-io/valkey**
+- 2026-12-23 · [Raft Cluster: report total messages sent and received in CLUSTER INFO](https://github.com/valkey-io/valkey/pull/6164) in **valkey-io/valkey**
 - 2026-12-23 · [Raft Cluster: fix a voter rebalancing race and a flaky snapshot test](https://github.com/valkey-io/valkey/pull/6127) in **valkey-io/valkey**
 - 2026-12-23 · [Raft Cluster: reconnect the old leader in the DEL\_VOTER step-down test](https://github.com/valkey-io/valkey/pull/6150) in **valkey-io/valkey**
 - 2026-12-22 · [nrUE: honor the -q interval for L1 timing statistics](https://github.com/duranta-project/openairinterface5g/pull/1357) in **duranta-project/openairinterface5g**
@@ -61,9 +64,6 @@ I love Linux kernel, but just a newbie ;)
 - 2026-08-10 · [Fix re-entry into processPendingCommandAndInputBuffer on blocked clients](https://github.com/valkey-io/valkey/pull/4376) in **valkey-io/valkey**
 - 2026-08-10 · [Fix frozen monotonic clock on unsynchronised TSC hosts](https://github.com/valkey-io/valkey/pull/4346) in **valkey-io/valkey**
 - 2026-08-07 · [Fix/ready key blocked client uaf](https://github.com/valkey-io/valkey/pull/4212) in **valkey-io/valkey**
-- 2026-08-06 · [tests/rdma: add valkey-benchmark --rdma stress for RDMA + IO threads](https://github.com/valkey-io/valkey/pull/4025) in **valkey-io/valkey**
-- 2026-08-05 · [Fix RDMA + IO threads re-entrancy and busy-loop via connection postpone masks](https://github.com/valkey-io/valkey/pull/3611) in **valkey-io/valkey**
-- 2026-08-03 · [Fix RESP3 push frame torn apart on self-publish with copy avoidance](https://github.com/valkey-io/valkey/pull/4253) in **valkey-io/valkey**
 <!-- END_RECENT_PRS -->
 
 [Browse all merged pull requests](https://github.com/search?q=author%3Aquanyeyang+is%3Apr+is%3Amerged+-user%3Aquanyeyang&type=pullrequests)
