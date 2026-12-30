@@ -14,6 +14,7 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-29 · [Raft Cluster: recheck requests before retrying stale proposals](https://github.com/valkey-io/valkey/pull/6044) in **valkey-io/valkey**
 - 2026-12-23 · [Fix reply ordering during synchronous cluster redirects](https://github.com/valkey-io/libvalkey/pull/392) in **valkey-io/libvalkey**
 - 2026-12-23 · [Raft: keep IMPORTING until the target applies SLOT\_CHANGE](https://github.com/valkey-io/valkey/pull/6161) in **valkey-io/valkey**
 - 2026-12-23 · [Raft Cluster: report total messages sent and received in CLUSTER INFO](https://github.com/valkey-io/valkey/pull/6164) in **valkey-io/valkey**
