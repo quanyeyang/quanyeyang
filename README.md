@@ -14,6 +14,8 @@ I love Linux kernel, but just a newbie ;)
 <summary><strong>Recent merged pull requests</strong> · updated daily</summary>
 
 <!-- BEGIN_RECENT_PRS -->
+- 2026-12-30 · [Raft Cluster: avoid a slot ownership race in the MIGRATESLOTS test](https://github.com/valkey-io/valkey/pull/6285) in **valkey-io/valkey**
+- 2026-12-30 · [Raft Cluster: apply NODE\_FAIL to the local node](https://github.com/valkey-io/valkey/pull/6218) in **valkey-io/valkey**
 - 2026-12-30 · [Raft Cluster: avoid disconnects in the next\_index backoff test](https://github.com/valkey-io/valkey/pull/6267) in **valkey-io/valkey**
 - 2026-12-29 · [Raft Cluster: recheck requests before retrying stale proposals](https://github.com/valkey-io/valkey/pull/6044) in **valkey-io/valkey**
 - 2026-12-23 · [Fix reply ordering during synchronous cluster redirects](https://github.com/valkey-io/libvalkey/pull/392) in **valkey-io/libvalkey**
